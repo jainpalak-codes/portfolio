@@ -1,4 +1,4 @@
-![Palak Jain - AI & Machine Learning Portfolio](assets/palak-banner.png)
+
 
 # 👋 Hey, I'm Palak Jain!
 
