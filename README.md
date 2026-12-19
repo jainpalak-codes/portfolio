@@ -1,102 +1,88 @@
-# 👋 Hey there! I'm Palak Jain
+# 👋 Hi there! I'm Palak Jain
 
-### 💻 AI/ML Enthusiast | Aspiring Data Scientist | Developer
+### 💻 AI/ML Enthusiast | Python Developer | Aspiring Data Scientist
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8A5CF6&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence+%26+ML;Building+Projects+That+Solve+Problems;Turning+Ideas+Into+Technology;Always+Learning.+Always+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=8A5CF6\&center=true\&vCenter=true\&width=650\&lines=Exploring+Artificial+Intelligence+%26+ML;Building+Projects+That+Solve+Problems;Turning+Ideas+Into+Technology;Always+Learning.+Always+Growing)." alt="Typing SVG" /> \</p>
+I'm passionate about exploring technology, building meaningful projects, and turning ideas into practical solutions through Artificial Intelligence, Machine Learning, and Data Science.
 
-\<p align="center">   \<a href="[https://palakjain-portfolio.netlify.app/](https://palakjain-portfolio.netlify.app/)">     \<img src="[https://img.shields.io/badge/🌐\_VISIT_MY_PORTFOLIO-8A5CF6?style=for-the-badge](https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-8A5CF6?style=for-the-badge)" />   \</a>   \<a href="[https://www.linkedin.com/in/-jainpalak](https://www.linkedin.com/in/-jainpalak)">     \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/jainpalak-codes](https://github.com/jainpalak-codes)">     \<img src="[https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+🌐 **Explore my work:** [Personal Portfolio](https://palakjain-portfolio.netlify.app/)
 
 ---
 
 ## ✨ About Me
 
-I'm Palak Jain, an enthusiastic technology learner passionate about **Artificial Intelligence, Machine Learning, Data Science, and Software Development**.
+I'm an enthusiastic technology learner who enjoys experimenting with new technologies, solving problems, and developing projects that combine creativity with technical skills.
 
-I enjoy exploring new technologies, solving real-world problems, experimenting with innovative ideas, and transforming concepts into practical projects.
+- 🔍 Exploring Artificial Intelligence and Machine Learning.
+- 🐍 Interested in Python programming and Data Science.
+- 📊 Enjoy working with predictive analytics and data-driven solutions.
+- 💡 Passionate about building practical and innovative applications.
+- 🌱 Always learning, improving, and exploring new possibilities.
 
-My goal is to continuously grow as a technology professional while building meaningful solutions through code, creativity, and curiosity.
+## 🛠️ Technical Skills
 
-- 🔭 Exploring AI, Machine Learning, and Data Science.
-- 💡 Interested in building innovative, real-world applications.
-- 📊 Passionate about predictive analytics and research.
-- 🌱 Continuously learning and improving my technical skills.
-- 🎯 Aspiring to contribute to impactful technology projects.
+**Programming Languages**
+- Python
+- JavaScript
 
----
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+
+**Areas of Interest**
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Predictive Analytics
+- Data Analysis
+- Software Development
+
+**Tools**
+- Git
+- GitHub
+- Visual Studio Code
 
 ## 🚀 Featured Projects
 
 Here are some projects from my development journey:
 
-| Project                                 | Description                                                  |
-| --------------------------------------- | ------------------------------------------------------------ |
-| 🔮 **Poorva-Suchak**                    | A predictive analytics project.                              |
-| 💰 **MoneyMap**                         | A project focused on personal finance and money management.  |
-| 🤖 **BugZero AI**                       | An AI-focused project exploring intelligent bug detection.   |
-| ☄️ **SkyCam Meteor Detector**           | A project focused on meteor detection.                       |
-| 🚭 **Smoke Free App**                   | An application focused on supporting a smoke-free lifestyle. |
-| 💳 **Digital Payment Adoption & Trust** | Research exploring digital payment adoption and trust.       |
-| 🌊 **Underwater Adventure**             | An interactive development project.                          |
+| Project | Description |
+|---|---|
+| 🔮 **Poorva-Suchak** | A predictive analytics project focused on forecasting and insights. |
+| 💰 **MoneyMap** | A personal finance and money management project. |
+| 🤖 **BugZero AI** | An AI-focused project exploring intelligent bug detection. |
+| ☄️ **SkyCam Meteor Detector** | A project focused on detecting meteors. |
+| 🚭 **Smoke Free App** | An application focused on supporting a smoke-free lifestyle. |
+| 💳 **Digital Payment Adoption & Trust** | Research exploring digital payment adoption and user trust. |
+| 🌊 **Underwater Adventure** | An interactive development project. |
 
-🌐 **Explore my projects:** [Visit My Portfolio](https://palakjain-portfolio.netlify.app/)
+🔗 **Explore my projects:** [Visit My Portfolio](https://palakjain-portfolio.netlify.app/)
 
----
+## 🧠 Research Interests
 
-## 🧠 Research & Technical Interests
+I'm interested in exploring technology through research and experimentation, particularly in:
 
-I'm particularly interested in exploring:
-
-- Artificial Intelligence and Machine Learning
 - Predictive Maintenance
 - Air Quality Index (AQI) Prediction
-- Data Analysis and Predictive Modeling
+- Machine Learning Model Comparison
 - Cryptographic Algorithms
-- Emerging Technologies and Innovation
+- Data Analysis and Predictive Modeling
 
----
+## 🎯 My Goal
 
-## 🛠️ Technologies & Skills
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode\&theme=dark)" />
-\</p>
-
-**Core Areas:**
-
-- Python Programming
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- Predictive Analytics
-- Web Development
-
----
-
-## 📊 GitHub Overview
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=jainpalak-codes&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=jainpalak-codes\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jainpalak-codes&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jainpalak-codes\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
-
----
+To continuously develop my technical knowledge, gain practical experience, collaborate with innovative minds, and contribute to technology-driven solutions that make a difference.
 
 ## 🤝 Let's Connect!
 
-I'm always open to connecting with fellow developers, technology enthusiasts, recruiters, and professionals.
+I'm always happy to connect with developers, recruiters, technology enthusiasts, and professionals who share an interest in innovation and learning.
 
-\<p align="center">   \<a href="mailto\:jainpalak048\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/-jainpalak](https://www.linkedin.com/in/-jainpalak)">     \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   \</a>   \<a href="[https://github.com/jainpalak-codes](https://github.com/jainpalak-codes)">     \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
-
-📧 **Email:** [jainpalak048@gmail.com](mailto\:jainpalak048@gmail.com)
-
-💼 **LinkedIn:** [https://www.linkedin.com/in/-jainpalak](https://www.linkedin.com/in/-jainpalak)
-
-🌐 **Portfolio:** [https://palakjain-portfolio.netlify.app/](https://palakjain-portfolio.netlify.app/)
+- 📧 **Email:** [jainpalak048@gmail.com](mailto:jainpalak048@gmail.com)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/-jainpalak)
+- 🐙 **GitHub:** [jainpalak-codes](https://github.com/jainpalak-codes)
+- 🌐 **Portfolio:** [Visit my website](https://palakjain-portfolio.netlify.app/)
 
 ---
 
-\<p align="center">
-&#x20; \### ⭐ Thanks for visiting my GitHub!
-&#x20; \<br/>
-&#x20; \<b>Learning. Building. Innovating. Growing. 🚀\</b>
-\</p>
+### ⭐ Thanks for visiting my GitHub!
+
+*Learning continuously. Building creatively. Growing every day. 🚀*
