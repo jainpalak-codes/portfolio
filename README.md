@@ -1,3 +1,5 @@
+![Palak Jain - AI & Machine Learning Portfolio](assets/palak-banner.png)
+
 # 👋 Hey, I'm Palak Jain!
 
 ### AI & Machine Learning Enthusiast | Building Ideas into Solutions
