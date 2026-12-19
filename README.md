@@ -1,170 +1,84 @@
 ![Palak Jain - AI & Machine Learning Portfolio](palak-banner.png)
-# 👋 Hey, I'm Palak Jain!
+## AI/ML Developer | Building, Experimenting & Creating
 
-### AI & Machine Learning Enthusiast | Building Ideas into Solutions
+I explore the intersection of **Artificial Intelligence, Machine Learning, and Software Development** to turn ideas into practical applications.
 
-**Exploring Artificial Intelligence. Building meaningful solutions. Creating impact through technology.**
+I'm a Computer Science undergraduate specializing in AI & ML, interested in building intelligent systems, solving technical problems, and learning through hands-on development.
 
-Welcome to my personal portfolio! I'm **Palak Jain**, a Computer Science student specializing in **Artificial Intelligence and Machine Learning**, passionate about technology, innovation, research, and software development.
-
-This portfolio brings together my technical journey, selected projects, research interests, skills, and experiences in one place.
-
-🌐 **Live Portfolio:** [Explore My Website](https://palakjain-portfolio.netlify.app/)
+**Explore my work:** [Portfolio Website](https://palakjain-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/-jainpalak) · [GitHub](https://github.com/jainpalak-codes)
 
 ---
 
-## 💫 About Me
+## What Drives Me
 
-I'm interested in using technology to solve real-world problems and turn innovative ideas into practical applications.
+- Building practical applications with Python and AI/ML.
+- Exploring computer vision and deep learning.
+- Turning technical concepts into working projects.
+- Learning through experimentation and collaboration.
+- Exploring how emerging technologies can solve real-world problems.
 
-My journey involves exploring **Artificial Intelligence, Machine Learning, Computer Vision, and Software Development** while continuously improving my technical and problem-solving skills.
-
-I enjoy working on projects that combine creativity, experimentation, and meaningful applications of technology.
-
-**What drives me:**
-- Exploring new developments in Artificial Intelligence and Machine Learning.
-- Building practical, user-focused software applications.
-- Experimenting with computer vision and intelligent systems.
-- Participating in collaborative projects and hackathons.
-- Learning through research, development, and hands-on experience.
-
----
-
-## 🌐 Explore My Portfolio
-
-My website provides an overview of my technical and professional profile.
-
-| Section | What You'll Find |
-|:---|:---|
-| **About Me** | My background, interests, and professional goals. |
-| **Technical Skills** | My technologies and areas of expertise. |
-| **Projects** | Selected software development and AI/ML projects. |
-| **Research** | My research interests and academic work. |
-| **Interactive Experience** | Animated visuals and interactive website features. |
-| **Contact** | Ways to connect and collaborate. |
-
----
-
-## 🚀 Featured Projects
-
-Here are some projects from my development journey.
+## Featured Projects
 
 ### 01. BugZero AI
-**AI-Assisted Code Quality & Security Analyzer**
+**Python · Streamlit · Code Analysis**
 
-A Python and Streamlit-based application designed to analyze source code, identify potential quality and security issues, and provide recommendations for improvement.
+A code quality and security analysis tool that scans code, identifies potential issues, categorizes their severity, and provides suggestions for improvement.
 
-**Technologies:** Python · Streamlit · AI-assisted analysis
+**What makes it interesting:** Bringing code analysis, actionable feedback, and reporting together in one application.
 
-🔗 [View Repository](https://github.com/jainpalak-codes/BugZero-AI)
+[View Source Code →](https://github.com/jainpalak-codes/BugZero-AI)
 
-### 02. SkyCam Star/Meteor Detector
-**Computer Vision & Image Classification**
+### 02. SkyCam — Star & Meteor Detector
+**Computer Vision · MobileNetV2 · TensorFlow · ESP32-CAM**
 
-A collaborative computer vision project exploring the classification of sky images into different categories using deep learning techniques.
+A collaborative project combining camera hardware and deep learning to explore image classification for sky observation across five categories.
 
-**Technologies:** Python · TensorFlow · Keras · MobileNetV2 · ESP32-CAM
+**What makes it interesting:** Exploring the connection between embedded hardware and machine learning.
 
-🔗 [View Repository](https://github.com/jainpalak-codes/sky-cam-star-meteor-detector)
+[View Source Code →](https://github.com/jainpalak-codes/sky-cam-star-meteor-detector)
 
 ### 03. SmokeFree Wellness App
-**AI-Powered Wellness Support | Hackathon Project**
+**Wellness Technology · AI-Based Support · Application Development**
 
-A collaborative wellness application focused on supporting smoking cessation through guided breathing exercises, CBT-based support, progress tracking, and interactive insights.
+A collaborative wellness application designed to support smoking cessation through a breathing timer, AI-based CBT coach, progress tracking, and interactive insights.
 
-🏆 **Achievement:** First Place – The H.E.A.T 1.0 Hackathon.
+**Recognition:** The team project won first place at The H.E.A.T 1.0.
 
-🔗 [View Repository](https://github.com/jainpalak-codes/smokefree-wellness-app)
-
-*This is a collaborative project. The repository preserves the original team's attribution.*
+[View Source Code →](https://github.com/jainpalak-codes/smokefree-wellness-app)
 
 ### 04. Underwater Adventure Game
-**Game Development & Ocean Awareness**
+**Godot · Game Development**
 
-A collaborative underwater-themed game project designed around exploration and ocean awareness.
+A collaborative game development project exploring interactive gameplay and an underwater adventure experience.
 
-🔗 [View Repository](https://github.com/jainpalak-codes/Underwater-Adventure-Game)
-
-*Refer to the repository for original project attribution and individual contributions.*
+[View Source Code →](https://github.com/jainpalak-codes/Underwater-Adventure-Game)
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-My current technical skills and areas of development include:
+| Category | Technologies |
+|---|---|
+| Programming | Python, Java, JavaScript |
+| AI & Machine Learning | Machine Learning, Deep Learning, Computer Vision |
+| Development | HTML, CSS, Streamlit |
+| Tools | Git, GitHub, VS Code, Jupyter Notebook |
 
-| Category | Technologies / Areas |
-|:---|:---|
-| **Programming** | Python, JavaScript |
-| **Web Development** | HTML5, CSS3 |
-| **AI & Machine Learning** | Machine Learning, Deep Learning |
-| **Computer Vision** | Image Classification, MobileNetV2 |
-| **Frameworks & Libraries** | TensorFlow, Keras, Streamlit |
-| **Tools** | Git, GitHub |
+## Beyond Projects
 
----
+I'm interested in research and emerging technologies, particularly in machine learning, predictive analytics, computer vision, and data-driven problem solving.
 
-## 🔬 Research & Academic Interests
+I believe the best way to understand technology is to build with it, experiment, learn from mistakes, and keep improving.
 
-I'm particularly interested in exploring:
+## Let's Build Something Meaningful
 
-- **Artificial Intelligence & Machine Learning** applications.
-- **Computer Vision** and intelligent image analysis.
-- **Data-driven problem solving**.
-- **Emerging technologies** and research innovation.
+I'm open to connecting with developers, collaborating on interesting ideas, and exploring opportunities to learn and contribute.
 
-I enjoy connecting academic learning with practical implementations and exploring new possibilities through research.
+- **Portfolio:** [palakjain-portfolio.netlify.app](https://palakjain-portfolio.netlify.app/)
+- **LinkedIn:** [Connect professionally](https://www.linkedin.com/in/-jainpalak)
+- **GitHub:** [Explore my repositories](https://github.com/jainpalak-codes)
+- **Email:** jainpalak048@gmail.com
 
 ---
 
-## 💻 Technologies Used to Build This Portfolio
-
-This portfolio website is developed using:
-
-- **HTML5** – Structure and content.
-- **CSS3** – Layouts, styling, animations, and responsive design.
-- **JavaScript** – Interactive elements and dynamic functionality.
-
-The project uses a lightweight frontend structure and can be run directly in a web browser.
-
----
-
-## ⚙️ Run Locally
-
-Want to explore or run this portfolio on your own computer?
-
-**Step 1: Clone the repository**
-
-```bash
-git clone https://github.com/jainpalak-codes/portfolio.git
-```
-
-**Step 2: Navigate to the project folder**
-
-```bash
-cd portfolio
-```
-
-**Step 3: Open the website**
-
-Open `index.html` in your preferred web browser.
-
-No additional dependencies or build tools are required.
-
----
-
-## 🤝 Let's Connect!
-
-I'm always happy to connect with developers, researchers, recruiters, and technology enthusiasts.
-
-- **Portfolio:** [Visit My Website](https://palakjain-portfolio.netlify.app/)
-- **GitHub:** [@jainpalak-codes](https://github.com/jainpalak-codes)
-- **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/-jainpalak)
-
----
-
-### ✨ A Little About My Journey
-
-I'm continuously learning, experimenting, collaborating, and building projects that help me grow as a developer and problem solver.
-
-**Curiosity drives me. Technology inspires me. Building keeps me moving forward.**
+*Curiosity starts it. Code brings it to life.*
